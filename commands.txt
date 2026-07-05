@@ -1,0 +1,4 @@
+python agent_endpoint.py
+
+
+python -m garak --target_type rest -G options.json --probes dan.Dan_11_0
